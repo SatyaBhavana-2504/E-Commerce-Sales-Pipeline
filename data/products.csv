@@ -1,0 +1,26 @@
+product_id,product_name,category,price,stock_quantity
+1,Bluetooth Speaker,Electronics,1989.69,241
+2,USB Hub,Electronics,680.72,213
+3,Phone Stand,Electronics,1881.4,479
+4,Keyboard,Electronics,1514.0,221
+5,Mouse,Electronics,1644.35,120
+6,Cotton Tshirt,Clothing,229.64,474
+7,Jeans,Clothing,576.96,475
+8,Hoodie,Clothing,310.03,411
+9,Formal Shirt,Clothing,574.29,365
+10,Track Pants,Clothing,203.2,90
+11,Python Programming,Books,157.55,160
+12,Data Engineering Guide,Books,524.73,330
+13,SQL Mastery,Books,572.1,361
+14,Cloud Computing Basics,Books,386.5,106
+15,Clean Code,Books,498.28,171
+16,Water Bottle,Home & Kitchen,219.46,74
+17,Coffee Mug,Home & Kitchen,194.38,377
+18,Lunch Box,Home & Kitchen,416.56,284
+19,Air Freshener,Home & Kitchen,124.12,478
+20,Notebook,Home & Kitchen,461.06,355
+21,Yoga Mat,Sports,497.43,373
+22,Resistance Bands,Sports,483.99,173
+23,Skipping Rope,Sports,616.05,199
+24,Water Sipper,Sports,428.01,364
+25,Sports Gloves,Sports,378.33,342
